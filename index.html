@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO META TAGS ============ -->
+  <title>SkillUp Academy | Online Courses in Programming, AI &amp; Web Development</title>
+  <meta name="description" content="SkillUp Academy is an online learning platform offering courses in web development, programming, AI, data science and cybersecurity. Learn today, build tomorrow." />
+  <meta name="keywords" content="online learning, programming courses, web development, artificial intelligence, data science, cybersecurity, SQL, Python, Java" />
+  <meta name="author" content="SkillUp Academy" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.skillupacademy.example.com/" />
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SkillUp Academy" />
+  <meta property="og:title" content="SkillUp Academy | Learn New Skills. Build Your Future." />
+  <meta property="og:description" content="Join thousands of students learning web development, programming, AI and more with expert instructors and hands-on projects." />
+  <meta property="og:url" content="https://www.skillupacademy.example.com/" />
+  <meta property="og:image" content="https://images.pexels.com/photos/5212687/pexels-photo-5212687.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SkillUp Academy | Learn New Skills. Build Your Future." />
+  <meta name="twitter:description" content="Online courses in web development, programming, AI, data science and cybersecurity." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/mortarboard-fill.svg" />
+
+  <!-- ============ STYLESHEETS (CDN) ============ -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured data helps search engines understand the site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "SkillUp Academy",
+    "slogan": "Learn Today, Build Tomorrow.",
+    "url": "https://www.skillupacademy.example.com/",
+    "description": "Online learning platform for web development, programming, AI, data science and cybersecurity.",
+    "sameAs": [
+      "https://www.facebook.com/skillupacademy",
+      "https://www.twitter.com/skillupacademy",
+      "https://www.linkedin.com/company/skillupacademy",
+      "https://www.youtube.com/@skillupacademy"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link: lets keyboard users jump straight to the content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================================================
+       NAVIGATION BAR
+  =================================================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home" aria-label="SkillUp Academy home">
+          <span class="brand-icon" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+          <span class="brand-text">SkillUp<span class="text-accent">Academy</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#instructors">Instructors</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex flex-column flex-lg-row gap-2 pb-3 pb-lg-0">
+            <a href="#" class="btn btn-outline-navy px-4" aria-label="Log in to your account">Login</a>
+            <a href="#cta" class="btn btn-accent px-4">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================================================
+         HERO SECTION
+    =================================================== -->
+    <section id="home" class="hero d-flex align-items-center" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <span class="badge rounded-pill hero-badge reveal mb-3">
+                <i class="bi bi-lightning-charge-fill me-1" aria-hidden="true"></i> Learn Today, Build Tomorrow.
+              </span>
+              <h1 id="hero-heading" class="hero-title reveal">Learn New Skills.<br /><span class="text-primary">Build Your Future.</span></h1>
+              <p class="hero-text reveal" style="font-size: 1.125rem;">
+                SkillUp Academy is an online learning platform where you can master programming,
+                web development, artificial intelligence and more — with expert-led courses,
+                hands-on projects and certificates that employers recognise.
+              </p>
+              <div class="d-flex flex-wrap gap-3 reveal">
+                <a href="#courses" class="btn btn-primary btn-lg px-4">
+                  Explore Courses <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+                <a href="#cta" class="btn btn-outline-navy btn-lg px-4">Get Started</a>
+              </div>
+
+              <!-- Platform statistics -->
+              <dl class="hero-stats reveal d-flex flex-wrap gap-4 mt-5 mb-0">
+                <div class="stat">
+                  <dt class="visually-hidden">Courses available</dt>
+                  <dd class="stat-number mb-0"><span class="counter" data-target="120">0</span>+</dd>
+                  <dd class="stat-label">Online Courses</dd>
+                </div>
+                <div class="stat">
+                  <dt class="visually-hidden">Students enrolled</dt>
+                  <dd class="stat-number mb-0"><span class="counter" data-target="15400">0</span>+</dd>
+                  <dd class="stat-label">Active Students</dd>
+                </div>
+                <div class="stat">
+                  <dt class="visually-hidden">Expert instructors</dt>
+                  <dd class="stat-number mb-0"><span class="counter" data-target="45">0</span>+</dd>
+                  <dd class="stat-label">Instructors</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-image reveal position-relative">
+              <img src="https://images.pexels.com/photos/5212687/pexels-photo-5212687.jpeg?auto=compress&cs=tinysrgb&w=940"
+                   alt="Students collaborating on laptops during an online class at SkillUp Academy"
+                   class="img-fluid rounded-4 shadow-lg" width="940" height="650" fetchpriority="high" />
+              <div class="hero-card position-absolute d-none d-md-flex align-items-center gap-3 shadow-sm">
+                <span class="hero-card-icon bg-success-subtle text-success" aria-hidden="true"><i class="bi bi-patch-check-fill"></i></span>
+                <div>
+                  <p class="fw-bold mb-0">Certificate Earned</p>
+                  <small class="text-muted">Full Stack Web Development</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         CATEGORIES SECTION
+    =================================================== -->
+    <section id="categories" class="section-padding" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Categories</span>
+          <h2 id="categories-heading" class="section-title">Explore Top Learning Categories</h2>
+          <p class="section-subtitle">Find the field that matches your ambition and start building real skills today.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-code-slash category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Web Development</h3>
+              <p class="category-count">24 Courses</p>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-terminal category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Programming</h3>
+              <p class="category-count">32 Courses</p>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-cpu category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Artificial Intelligence</h3>
+              <p class="category-count">18 Courses</p>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-bar-chart-line category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Data Science</h3>
+              <p class="category-count">15 Courses</p>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-database category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Database Management</h3>
+              <p class="category-count">12 Courses</p>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 reveal">
+            <article class="category-card h-100">
+              <i class="bi bi-shield-lock category-icon" aria-hidden="true"></i>
+              <h3 class="category-title">Cybersecurity</h3>
+              <p class="category-count">19 Courses</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         POPULAR COURSES SECTION (cards are rendered by JavaScript)
+    =================================================== -->
+    <section id="courses" class="section-padding bg-white" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Popular Courses</span>
+          <h2 id="courses-heading" class="section-title">Our Most Loved Courses</h2>
+          <p class="section-subtitle">Search, filter by difficulty and find the course that moves your career forward.</p>
+        </div>
+
+        <!-- Search + difficulty filter toolbar -->
+        <div class="row g-3 justify-content-center mb-5 reveal">
+          <div class="col-12 col-md-6 col-lg-5">
+            <label for="courseSearch" class="visually-hidden">Search courses</label>
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0" aria-hidden="true"><i class="bi bi-search"></i></span>
+              <input type="search" id="courseSearch" class="form-control border-start-0" autocomplete="off"
+                     placeholder="Search courses, e.g. Python…" />
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-auto">
+            <label for="levelFilter" class="visually-hidden">Filter courses by difficulty level</label>
+            <select id="levelFilter" class="form-select">
+              <option value="all">All Levels</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row g-4" id="courseGrid">
+          <!-- Course cards injected here by js/script.js -->
+        </div>
+        <p id="noResults" class="text-center text-muted py-5 d-none" role="status">
+          <i class="bi bi-emoji-frown fs-3 d-block mb-2" aria-hidden="true"></i>
+          No courses match your search. Try a different keyword or level.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         WHY CHOOSE US SECTION
+    =================================================== -->
+    <section id="about" class="section-padding" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 id="about-heading" class="section-title">The SkillUp Academy Advantage</h2>
+          <p class="section-subtitle">Everything you need to go from curious beginner to confident professional.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-person-video3 feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Expert Instructors</h3>
+              <p class="feature-text">Learn from industry professionals with years of real-world experience and a passion for teaching.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-clock-history feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Flexible Learning</h3>
+              <p class="feature-text">Study on any device, at any time. Your courses fit around your schedule, not the other way around.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-kanban feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Practical Projects</h3>
+              <p class="feature-text">Build a portfolio as you learn through guided, real-world projects in every single course.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-award feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Certificates of Completion</h3>
+              <p class="feature-text">Earn recognised certificates that validate your new skills and strengthen your CV or LinkedIn profile.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-cash-coin feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Affordable Courses</h3>
+              <p class="feature-text">High-quality education without the high price tag, including a growing library of free courses.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card h-100">
+              <i class="bi bi-speedometer2 feature-icon" aria-hidden="true"></i>
+              <h3 class="feature-title">Learn at Your Own Pace</h3>
+              <p class="feature-text">No deadlines, no pressure. Rewatch lessons, skip ahead or slow down — you set the rhythm.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         HOW IT WORKS SECTION
+    =================================================== -->
+    <section id="how-it-works" class="section-padding bg-navy text-white" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">How It Works</span>
+          <h2 id="how-heading" class="section-title">Start Learning in Three Simple Steps</h2>
+        </div>
+
+        <div class="row g-4 position-relative">
+          <div class="col-md-4 reveal">
+            <article class="step-card">
+              <span class="step-number" aria-hidden="true">1</span>
+              <i class="bi bi-book step-icon" aria-hidden="true"></i>
+              <h3 class="h5 fw-bold">Choose Your Course</h3>
+              <p class="step-text">Browse our catalogue, filter by level or topic, and pick the course that fits your goals.</p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="step-card">
+              <span class="step-number" aria-hidden="true">2</span>
+              <i class="bi bi-play-circle step-icon" aria-hidden="true"></i>
+              <h3 class="h5 fw-bold">Start Learning</h3>
+              <p class="step-text">Watch bite-sized video lessons, complete quizzes and follow along with the exercises.</p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="step-card">
+              <span class="step-number" aria-hidden="true">3</span>
+              <i class="bi bi-rocket-takeoff step-icon" aria-hidden="true"></i>
+              <h3 class="h5 fw-bold">Develop Your Skills</h3>
+              <p class="step-text">Apply what you learn in real projects, earn your certificate and showcase your new abilities.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         INSTRUCTORS SECTION
+    =================================================== -->
+    <section id="instructors" class="section-padding" aria-labelledby="instructors-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Team</span>
+          <h2 id="instructors-heading" class="section-title">Meet Our Expert Instructors</h2>
+          <p class="section-subtitle">Industry professionals dedicated to helping you succeed.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 reveal">
+            <article class="instructor-card h-100 text-center">
+              <div class="instructor-photo mx-auto mt-4">
+                <img src="https://images.pexels.com/photos/7989025/pexels-photo-7989025.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop"
+                     alt="Portrait of Dr. Adam Carter, senior full stack web development instructor" width="150" height="150" loading="lazy" />
+              </div>
+              <div class="instructor-body p-3">
+                <h3 class="h5 fw-bold mb-1">Dr. Adam Carter</h3>
+                <p class="instructor-role">Full Stack Web Development</p>
+                <p class="instructor-desc">10+ years building web applications and mentoring over 8,000 students worldwide.</p>
+                <ul class="instructor-social list-unstyled d-flex justify-content-center gap-2 mb-0">
+                  <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="Adam Carter on LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                  <li><a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Adam Carter on X (Twitter)"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="https://www.github.com" target="_blank" rel="noopener" aria-label="Adam Carter on GitHub"><i class="bi bi-github"></i></a></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <article class="instructor-card h-100 text-center">
+              <div class="instructor-photo mx-auto mt-4">
+                <img src="https://images.pexels.com/photos/5905753/pexels-photo-5905753.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop"
+                     alt="Portrait of Dr. Maya Johnson, machine learning and artificial intelligence instructor" width="150" height="150" loading="lazy" />
+              </div>
+              <div class="instructor-body p-3">
+                <h3 class="h5 fw-bold mb-1">Dr. Maya Johnson</h3>
+                <p class="instructor-role">Machine Learning &amp; AI</p>
+                <p class="instructor-desc">Former research scientist turning complex AI concepts into practical, learnable skills.</p>
+                <ul class="instructor-social list-unstyled d-flex justify-content-center gap-2 mb-0">
+                  <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="Maya Johnson on LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                  <li><a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Maya Johnson on X (Twitter)"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="https://www.github.com" target="_blank" rel="noopener" aria-label="Maya Johnson on GitHub"><i class="bi bi-github"></i></a></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <article class="instructor-card h-100 text-center">
+              <div class="instructor-photo mx-auto mt-4">
+                <img src="https://images.pexels.com/photos/6325958/pexels-photo-6325958.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop"
+                     alt="Portrait of Professor Michael Roberts, programming languages instructor" width="150" height="150" loading="lazy" />
+              </div>
+              <div class="instructor-body p-3">
+                <h3 class="h5 fw-bold mb-1">Prof. Michael Roberts</h3>
+                <p class="instructor-role">Programming Languages</p>
+                <p class="instructor-desc">University lecturer specialising in Python and Java with a friendly, hands-on teaching style.</p>
+                <ul class="instructor-social list-unstyled d-flex justify-content-center gap-2 mb-0">
+                  <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="Michael Roberts on LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                  <li><a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Michael Roberts on X (Twitter)"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="https://www.github.com" target="_blank" rel="noopener" aria-label="Michael Roberts on GitHub"><i class="bi bi-github"></i></a></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 reveal">
+            <article class="instructor-card h-100 text-center">
+              <div class="instructor-photo mx-auto mt-4">
+                <img src="https://images.pexels.com/photos/6981004/pexels-photo-6981004.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop"
+                     alt="Portrait of Dr. Elena Martinez, data science and database design instructor" width="150" height="150" loading="lazy" />
+              </div>
+              <div class="instructor-body p-3">
+                <h3 class="h5 fw-bold mb-1">Dr. Elena Martinez</h3>
+                <p class="instructor-role">Data Science &amp; Databases</p>
+                <p class="instructor-desc">Data engineer who has designed database systems for fintech and healthcare companies.</p>
+                <ul class="instructor-social list-unstyled d-flex justify-content-center gap-2 mb-0">
+                  <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="Elena Martinez on LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                  <li><a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Elena Martinez on X (Twitter)"><i class="bi bi-twitter-x"></i></a></li>
+                  <li><a href="https://www.github.com" target="_blank" rel="noopener" aria-label="Elena Martinez on GitHub"><i class="bi bi-github"></i></a></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         TESTIMONIALS SECTION
+    =================================================== -->
+    <section id="testimonials" class="section-padding bg-white" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 id="testimonials-heading" class="section-title">What Our Students Say</h2>
+        </div>
+
+        <div id="testimonialCarousel" class="carousel slide reveal" data-bs-ride="carousel" data-bs-interval="6000">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <blockquote class="testimonial">
+                <p class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                </p>
+                <p class="testimonial-text">"The Full Stack Web Development course changed my career. Within three months of finishing, I landed my first job as a junior developer. The projects were exactly what interviewers asked about."</p>
+                <img src="https://images.pexels.com/photos/7665704/pexels-photo-7665704.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
+                     alt="Photo of Sofia Reyes, junior web developer and SkillUp Academy graduate" class="testimonial-photo" width="64" height="64" loading="lazy" />
+                <p class="testimonial-name mb-0">Sofia Reyes</p>
+                <p class="testimonial-role">Junior Web Developer</p>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote class="testimonial">
+                <p class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                </p>
+                <p class="testimonial-text">"As a complete beginner, I was nervous about learning to code. The Python course broke everything down into simple steps, and the instructor answered every question. I've now built two of my own projects."</p>
+                <img src="https://images.pexels.com/photos/6942776/pexels-photo-6942776.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
+                     alt="Photo of David Kim, computer science student" class="testimonial-photo" width="64" height="64" loading="lazy" />
+                <p class="testimonial-name mb-0">David Kim</p>
+                <p class="testimonial-role">Computer Science Student</p>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote class="testimonial">
+                <p class="testimonial-stars" aria-label="Rated 4 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star" aria-hidden="true"></i>
+                </p>
+                <p class="testimonial-text">"The Machine Learning Fundamentals course was outstanding. Real datasets, real projects, and a certificate I added straight to my LinkedIn. Worth every minute."</p>
+                <img src="https://images.pexels.com/photos/14950779/pexels-photo-14950779.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
+                     alt="Photo of James Okafor, data analyst" class="testimonial-photo" width="64" height="64" loading="lazy" />
+                <p class="testimonial-name mb-0">James Okafor</p>
+                <p class="testimonial-role">Data Analyst</p>
+              </blockquote>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous testimonial</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next testimonial</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         FAQ SECTION (Bootstrap accordion)
+    =================================================== -->
+    <section id="faq" class="section-padding" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="section-header reveal">
+              <span class="section-tag">FAQ</span>
+              <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+              <p class="section-subtitle">Everything you need to know before you start learning.</p>
+            </div>
+
+            <div class="accordion reveal" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
+                    What is SkillUp Academy?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    SkillUp Academy is an online learning platform that offers expert-led video courses in programming,
+                    web development, artificial intelligence, data science, databases and cybersecurity. Our mission is
+                    simple: help you learn practical skills today so you can build a better tomorrow.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    Are the courses suitable for beginners?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Absolutely. Every course is labelled with a difficulty level — Beginner, Intermediate or Advanced —
+                    so you can start exactly where you are. Beginner courses assume no prior knowledge and guide you
+                    step by step from installation to your first project.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    Can I access courses anytime?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. Once you enrol, you get 24/7 lifetime access from any device — laptop, tablet or phone.
+                    All lessons are pre-recorded, so you can learn whenever it suits your schedule and rewatch
+                    any material as often as you like.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    Are certificates provided?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. After completing a course you receive a certificate of completion that you can download,
+                    print or add to your CV and LinkedIn profile. Certificates are recognised by our partner employers.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    Are there free courses?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes! We offer a growing selection of completely free courses, including our Introduction to
+                    Artificial Intelligence. Free courses include the same video lessons and projects — and you can
+                    upgrade later only if you want the certificate.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         CALL TO ACTION SECTION
+    =================================================== -->
+    <section id="cta" class="cta-section section-padding" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-card text-center reveal">
+          <h2 id="cta-heading" class="cta-title">Start Learning Today and Shape Your Future.</h2>
+          <p class="cta-text">Join over 15,000 students already building real skills with SkillUp Academy.</p>
+          <a href="#courses" class="btn btn-accent btn-lg px-5">
+            Join SkillUp Academy <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       FOOTER
+  =================================================== -->
+  <footer id="contact" class="site-footer" aria-labelledby="footer-heading">
+    <div class="container">
+      <h2 id="footer-heading" class="visually-hidden">Site footer: links, contact information and newsletter</h2>
+
+      <div class="row g-4 pb-4">
+        <!-- Brand + description -->
+        <div class="col-lg-4">
+          <a class="navbar-brand fw-bold d-inline-flex align-items-center gap-2 mb-3" href="#home" aria-label="SkillUp Academy home">
+            <span class="brand-icon" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+            <span class="brand-text">SkillUp<span class="text-accent">Academy</span></span>
+          </a>
+          <p class="footer-desc">
+            SkillUp Academy is an online learning platform helping students and professionals master
+            in-demand technology skills through expert-led courses and hands-on projects.
+            Learn Today, Build Tomorrow.
+          </p>
+          <ul class="footer-social list-unstyled d-flex gap-2 mb-0" aria-label="SkillUp Academy on social media">
+            <li><a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+            <li><a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a></li>
+            <li><a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+            <li><a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a></li>
+          </ul>
+        </div>
+
+        <!-- Quick links -->
+        <nav class="col-6 col-lg-2" aria-label="Footer quick links">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#instructors">Instructors</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <!-- Categories -->
+        <nav class="col-6 col-lg-2" aria-label="Footer course categories">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#courses">Web Development</a></li>
+            <li><a href="#courses">Programming</a></li>
+            <li><a href="#courses">Artificial Intelligence</a></li>
+            <li><a href="#courses">Data Science</a></li>
+            <li><a href="#courses">Cybersecurity</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact info + newsletter -->
+        <div class="col-lg-4">
+          <h3 class="footer-heading">Contact Us</h3>
+          <ul class="footer-contact list-unstyled">
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> 42 Learning Street, Knowledge City</li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:hello@skillupacademy.com">hello@skillupacademy.com</a></li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          </ul>
+
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="footer-heading">Subscribe to Our Newsletter</label>
+            <p class="footer-desc small">Get new course announcements and learning tips. No spam, ever.</p>
+            <div class="input-group">
+              <input type="email" id="newsletterEmail" name="email" class="form-control" required
+                     placeholder="you@example.com" autocomplete="email" aria-describedby="newsletterFeedback" />
+              <button type="submit" class="btn btn-accent">Subscribe</button>
+            </div>
+            <p id="newsletterFeedback" class="newsletter-feedback mt-2 mb-0" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+      <div class="row align-items-center pt-3 pb-4">
+        <div class="col-md-6">
+          <p class="copyright mb-0">&copy; 2026 SkillUp Academy. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="copyright mb-0">Learn Today, Build Tomorrow.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button (activated by JavaScript) -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top of page" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
