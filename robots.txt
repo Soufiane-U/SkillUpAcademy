@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soufiane-u.github.io/SkillUpAcademy/sitemap.xml
+Sitemap: https://soufiane-u.github.io/SkillUpAcademy/page_sitemap.xml
